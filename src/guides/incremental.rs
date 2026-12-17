@@ -1,7 +1,7 @@
 use cpui::{Style, Ui};
 #[derive(Default)]
 pub struct Incremental {
-    count: u32,
+    count: i32,
 }
 
 impl Incremental {
